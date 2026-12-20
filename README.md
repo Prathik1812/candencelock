@@ -12,13 +12,13 @@ Keystroke-rhythm authenticator in pure HTML, CSS and JS. Open `index.html`.
 
 ![Live cadence bars while typing](screenshots/2-typing-live-bars.png)
 
-**Unlocked (93.9% similarity)**
+**Unlocked (93.4% similarity)**
 
-![Unlocked (93.9% similarity)](screenshots/3-unlocked.png)
+![Unlocked (93.4% similarity)](screenshots/3-unlocked.png)
 
-**Denied (wrong rhythm, 20.5%)**
+**Denied (wrong rhythm, 20.2%)**
 
-![Denied (wrong rhythm, 20.5%)](screenshots/4-denied.png)
+![Denied (wrong rhythm, 20.2%)](screenshots/4-denied.png)
 
 Live site: _add link after deploying_
 
