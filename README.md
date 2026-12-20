@@ -20,7 +20,7 @@ Keystroke-rhythm authenticator in pure HTML, CSS and JS. Open `index.html`.
 
 ![Denied (wrong rhythm, 20.2%)](screenshots/4-denied.png)
 
-Live site: _add link after deploying_
+Live site: https://candencelock.vercel.app/
 
 ## How the similarity works
 Per inter-key gap (`score()` in `script.js`): `max(0, 1 - |actual - expected| / expected)`. Similarity is the mean of all gaps × 100. The tolerance slider sets the pass threshold: `need = 100 - tolerance`. Normalized mode rescales actual gaps so their total equals the expected total before scoring.
