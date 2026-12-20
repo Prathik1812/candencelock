@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CadenceLock · Keystroke Rhythm Authenticator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<nav class="nav" aria-label="Mode">
+<span class="logo"><i></i>CADENCELOCK</span>
+<button id="tabE" type="button" aria-pressed="true">Enroll</button>
+<button id="tabV" type="button" aria-pressed="false">Unlock</button>
+<span class="sp"></span>
+<button id="reset" type="button" class="danger">Clear profile</button>
+</nav>
+
+<section id="cad" class="cad" aria-labelledby="bh">
+<div class="cad-head">
+<h2 id="bh" class="tiny">Cadence signature · expected vs actual</h2>
+<div class="legend tiny"><span class="l-e">expected</span><span class="l-a">actual</span><span class="l-o">off &gt; 50%</span></div>
+</div>
+<div class="cad-body">
+<div class="bars" id="bars" role="img" aria-label="Expected versus actual inter-key intervals"></div>
+<div class="empty" id="empty">Awaiting keystrokes…</div>
+<div class="scan" aria-hidden="true"></div>
+<div class="verdict" id="verdict" aria-hidden="true"><b id="vWord"></b><span id="vPct"></span></div>
+</div>
+<div class="cad-foot">
+<div class="readout"><span class="tiny">Match</span><b id="matchNum">--</b></div>
+<div class="meter" aria-hidden="true"><div id="meter"></div><u id="thresh"></u></div>
+<div class="readout r"><span class="tiny">Threshold</span><b id="needNum">70%</b></div>
+</div>
+</section>
+
+<section class="stage" aria-labelledby="fh">
+<div class="panel">
+<h2 id="fh" class="tiny">Passphrase input</h2>
+<ol class="steps" id="steps" aria-label="Enrollment progress">
+<li data-s="1"><i>1</i>Sample</li><li data-s="2"><i>2</i>Confirm</li><li data-s="3"><i>3</i>Lock in</li>
+</ol>
+<form id="form" autocomplete="off">
+<label for="pw" id="lab" class="lab">Enrollment 1 of 3: type a passphrase (e.g. script wars 2026) and press Enter.</label>
+<div class="field"><input id="pw" type="text" autocomplete="off" spellcheck="false" aria-describedby="msg" placeholder="script wars 2026"><button class="go" type="submit" aria-label="Submit passphrase">→</button></div>
+<output id="msg" role="status" aria-live="polite">Ready.</output>
+<button id="clr" type="button" class="ghost">Clear input</button>
+</form>
+</div>
+
+<div class="side">
+<section id="verifyOpts" class="panel hide" aria-labelledby="oh">
+<h2 id="oh" class="tiny">Verification settings</h2>
+<label for="tol" class="lab">Tolerance <b id="tolv">30</b>% · needs ≥ <b id="need">70</b>%</label>
+<input id="tol" type="range" min="5" max="60" value="30">
+<button id="mode" type="button" aria-pressed="false">Normalized Rhythm Mode: off (Strict ms)</button>
+</section>
+<section id="histS" class="panel hide" aria-labelledby="hh">
+<h2 id="hh" class="tiny">Attempt history (last 5)</h2>
+<ol id="hist" class="hist"></ol>
+</section>
+<section id="enrollInfo" class="panel" aria-labelledby="ih">
+<h2 id="ih" class="tiny">Profile</h2>
+<p id="profInfo" class="lab">No profile enrolled.</p>
+</section>
+</div>
+</section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
